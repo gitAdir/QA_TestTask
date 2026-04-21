@@ -30,14 +30,14 @@ numpy>=1.26.0
 scikit-learn>=1.3.0
 
 --------------------------------------------------------------------------------
-📂 Arquivos de Dados
+## 📂 Arquivos de Dados
 Para a execução correta do script, certifique-se de que os seguintes arquivos CSV (fornecidos para o teste) estejam na mesma pasta do código:
 autoqa_output_gpt4o_240.csv: Saídas da IA — Modelo A.
 autoqa_output_gpt51_240.csv: Saídas da IA — Modelo B.
 outcomes_240.csv: Resultados reais dos alunos (presença e retenção).
 
 --------------------------------------------------------------------------------
-🚀 Como Executar a Análise
+## 🚀 Como Executar a Análise
 Com o ambiente configurado e os dados na pasta, execute o script principal via terminal:
 python autoqa_analysis_notebook.py
 Formatos Alternativos
@@ -46,7 +46,7 @@ VS Code: Abra o arquivo .py e utilize as funcionalidades de células interativas
 Jupyter: Se preferir, você pode renomear o arquivo para .ipynb para uma visualização em blocos de notas.
 
 --------------------------------------------------------------------------------
-📊 Estrutura da Análise
+## 📊 Estrutura da Análise
 O script processa os dados em dois grandes blocos estratégicos:
 BLOCK 1 — Reliability (Confiabilidade): Calcula a concordância bruta e o Cohen's Kappa entre os modelos. Aqui identificamos o "Inflation Gap", onde modelos mais novos tendem a ser mais "generosos" na pontuação.
 BLOCK 2 — Predictive Usefulness (Utilidade Preditiva): Cruza as notas da IA com os desfechos reais dos alunos. Calculamos a correlação e o Lift (Impacto) de cada item na retenção (m1_retained) e na presença da aula seguinte (next_lesson_attended).
